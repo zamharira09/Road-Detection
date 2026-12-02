@@ -1,0 +1,10 @@
+train:
+  - D:/KULIAH SEMESTER 5/analisi kerusakan jalan/dataset/dataset/train/images
+  - D:/KULIAH SEMESTER 5/analisi kerusakan jalan/perbaikan/data_tambahan/train/images
+val: D:/KULIAH SEMESTER 5/analisi kerusakan jalan/dataset/dataset/valid/images
+
+nc: 3
+names:
+  0: pothole
+  1: cracks
+  2: tidak rata

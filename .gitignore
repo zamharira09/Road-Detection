@@ -1,0 +1,54 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Dataset & video mentah (unduh terpisah dari sumber dataset)
+dataset/
+perbaikan/data_tambahan/
+*.ipynb
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.cache
+
+# Model weights & hasil training (kecuali model final aplikasi desktop)
+*.pt
+*.pth
+*.onnx
+!road-detection/desktop_app/models/best.pt
+training/runs/
+training/test_results/
+perbaikan/train_v2/
+perbaikan/train_v3/
+
+# File executable / binary besar (> 100 MB melebihi batas GitHub)
+*.exe
+road-detection/desktop_app/utils/ffmpeg.exe
+
+# Output runtime, upload, & konfigurasi lokal
+road-detection/output/
+road-detection/web/uploads/
+output/
+input/
+.config/
+
+# Environment, IDE, & OS
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
