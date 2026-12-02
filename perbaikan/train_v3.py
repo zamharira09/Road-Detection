@@ -1,3 +1,5 @@
+"""Fine-tuning script (stage 3) for YOLOv8 road damage detection."""
+
 import os
 import sys
 
